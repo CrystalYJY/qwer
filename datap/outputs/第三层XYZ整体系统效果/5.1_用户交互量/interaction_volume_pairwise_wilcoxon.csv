@@ -1,0 +1,10 @@
+﻿metric,metric_label,unit,comparison,left_condition,right_condition,n,n_effective,wilcoxon_w_min,p_raw,p_holm,rank_biserial,median_difference_left_minus_right,significant_holm_0_05
+user_utterance_turns,用户发话回合数,次,X-Y,X,Y,21,20,10.0,7.43866e-05,7.43866e-05,-0.904762,-3.0,yes
+user_utterance_turns,用户发话回合数,次,X-Z,X,Z,21,21,0,9.537e-07,2.861e-06,-1.0,-9.0,yes
+user_utterance_turns,用户发话回合数,次,Y-Z,Y,Z,21,20,3.0,9.5367e-06,1.90735e-05,-0.971429,-4.0,yes
+user_speech_s,用户累计说话时长,秒,X-Y,X,Y,21,21,15.0,0.0001239777,0.0001239777,-0.87013,-6.5,yes
+user_speech_s,用户累计说话时长,秒,X-Z,X,Z,21,21,0,9.537e-07,2.861e-06,-1.0,-17.1,yes
+user_speech_s,用户累计说话时长,秒,Y-Z,Y,Z,21,21,10.0,3.91006e-05,7.82013e-05,-0.91342,-9.6,yes
+duration_s,完整实验持续时间,秒,X-Y,X,Y,21,21,13.0,7.9155e-05,0.0001583099,-0.887446,-60.0,yes
+duration_s,完整实验持续时间,秒,X-Z,X,Z,21,21,0,9.537e-07,2.861e-06,-1.0,-155.937,yes
+duration_s,完整实验持续时间,秒,Y-Z,Y,Z,21,21,17.0,0.0001974106,0.0001974106,-0.852814,-103.486,yes

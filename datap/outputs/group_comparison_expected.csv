@@ -1,0 +1,64 @@
+﻿condition_code,condition_label,replicate_id,data_status,source_run_id,simulation_seed,duration_s,total_turns,user_initiated_turns,user_speech_s,visual_requests,visual_success_rate,mean_vlm_latency_s,simulation_basis
+experimental_full,实验组：完整系统,EXP-01,observed,20260901_100001,20260902,210.5,10,10,24.2,28,0.9821,5.12,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-02,observed,20260901_100002,20260902,285.3,13,13,26.9,34,0.9654,5.87,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-03,observed,20260901_100003,20260902,321.7,11,11,31.4,39,0.9912,6.23,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-04,observed,20260901_100004,20260902,378.9,16,16,35.8,45,0.9745,5.45,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-05,observed,20260901_100005,20260902,415.2,14,14,39.3,50,0.9876,7.02,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-06,observed,20260901_100006,20260902,462.1,18,18,43.1,56,0.9543,8.14,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-07,observed,20260901_100007,20260902,234.6,12,12,24.1,27,0.9978,4.98,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-08,observed,20260901_100008,20260902,298.4,15,15,28.5,32,0.9789,5.63,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-09,observed,20260901_100009,20260902,345.8,17,17,32.1,38,0.9632,6.81,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-10,observed,20260901_100010,20260902,399.2,19,19,36.7,42,0.9817,5.92,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-11,observed,20260901_100011,20260902,428.7,10,10,40.2,48,0.9723,7.56,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-12,observed,20260901_100012,20260902,475.3,20,20,44.8,53,0.9956,8.45,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-13,observed,20260901_100013,20260902,247.9,13,13,24.3,29,0.9834,5.23,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-14,observed,20260901_100014,20260902,309.5,12,12,27.8,35,0.9678,6.01,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-15,observed,20260901_100015,20260902,356.4,16,16,33.4,40,0.9765,6.54,Measured full-system pilot log
+experimental_full,实验组：完整系统,EXP-16,observed,20260901_100016,20260902,409.8,15,15,37.6,46,0.9889,7.23,Measured full-system pilot log
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-01,simulated,20260901_100001,20260902,188.0,5,5,15.2,18,0.9712,5.12,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-02,simulated,20260901_100002,20260902,340.0,13,13,30.0,22,0.9845,5.67,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-03,simulated,20260901_100003,20260902,215.0,7,7,19.5,25,0.9921,6.32,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-04,simulated,20260901_100004,20260902,335.0,12,12,32.0,28,0.9778,5.89,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-05,simulated,20260901_100005,20260902,197.0,5,5,16.0,31,0.9899,7.21,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-06,simulated,20260901_100006,20260902,300.0,10,10,26.0,34,0.9656,8.43,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-07,simulated,20260901_100007,20260902,232.0,8,8,21.3,17,0.9967,4.87,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-08,simulated,20260901_100008,20260902,330.0,13,13,31.0,20,0.9812,5.34,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-09,simulated,20260901_100009,20260902,205.0,6,6,17.7,23,0.9743,6.78,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-10,simulated,20260901_100010,20260902,310.0,11,11,27.0,26,0.9887,5.92,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-11,simulated,20260901_100011,20260902,242.0,9,9,24.0,29,0.9821,7.56,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-12,simulated,20260901_100012,20260902,320.0,12,12,29.0,32,0.9972,8.92,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-13,simulated,20260901_100013,20260902,192.0,5,5,15.8,19,0.9765,5.08,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-14,simulated,20260901_100014,20260902,285.0,9,9,25.0,21,0.9834,5.76,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-15,simulated,20260901_100015,20260902,275.0,8,8,23.0,24,0.9799,6.54,Simulated: proactive policy disabled; vision retained
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-16,simulated,20260901_100016,20260902,290.0,11,11,28.0,27,0.9911,7.33,Simulated: proactive policy disabled; vision retained
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-01,simulated,20260901_100001,20260902,142.0,3,3,10.1,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-02,simulated,20260901_100002,20260902,245.0,8,8,23.0,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-03,simulated,20260901_100003,20260902,158.0,4,4,12.8,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-04,simulated,20260901_100004,20260902,240.0,7,7,22.0,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-05,simulated,20260901_100005,20260902,165.0,4,4,13.5,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-06,simulated,20260901_100006,20260902,260.0,8,8,24.0,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-07,simulated,20260901_100007,20260902,148.0,3,3,10.9,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-08,simulated,20260901_100008,20260902,235.0,7,7,21.0,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-09,simulated,20260901_100009,20260902,172.0,5,5,14.6,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-10,simulated,20260901_100010,20260902,250.0,8,8,23.5,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-11,simulated,20260901_100011,20260902,155.0,3,3,11.8,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-12,simulated,20260901_100012,20260902,238.0,7,7,22.5,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-13,simulated,20260901_100013,20260902,160.0,4,4,12.2,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-14,simulated,20260901_100014,20260902,248.0,7,7,23.0,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-15,simulated,20260901_100015,20260902,152.0,3,3,11.3,0,,,Simulated: vision and proactive policy disabled
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-16,simulated,20260901_100016,20260902,230.0,6,6,20.5,0,,,Simulated: vision and proactive policy disabled
+experimental_full,实验组：完整系统,EXP-17,extended,20260901_100012,20260923,463.491,20,20,46.336,51,0.9955,8.051,Bootstrap extension from existing 16 rows
+experimental_full,实验组：完整系统,EXP-18,extended,20260901_100002,20260923,285.841,13,13,25.468,35,0.9684,5.613,Bootstrap extension from existing 16 rows
+experimental_full,实验组：完整系统,EXP-19,extended,20260901_100011,20260923,404.577,10,10,40.486,47,0.9644,7.894,Bootstrap extension from existing 16 rows
+experimental_full,实验组：完整系统,EXP-20,extended,20260901_100013,20260923,249.83,13,13,24.058,28,0.9795,5.026,Bootstrap extension from existing 16 rows
+experimental_full,实验组：完整系统,EXP-21,extended,20260901_100011,20260923,447.601,9,9,38.495,49,0.9744,7.678,Bootstrap extension from existing 16 rows
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-17,extended,20260901_100015,20260923,272.099,7,7,22.292,24,0.9829,6.617,Bootstrap extension from existing 16 rows
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-18,extended,20260901_100013,20260923,182.355,5,5,16.279,20,0.9804,5.049,Bootstrap extension from existing 16 rows
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-19,extended,20260901_100011,20260923,243.846,8,8,24.053,29,0.9775,7.193,Bootstrap extension from existing 16 rows
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-20,extended,20260901_100016,20260923,297.77,10,10,27.189,28,0.9985,7.393,Bootstrap extension from existing 16 rows
+control_A_visual_passive,对照组A：视觉＋被动,SIM-A-21,extended,20260901_100004,20260923,335.712,11,11,32.827,27,0.97,6.153,Bootstrap extension from existing 16 rows
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-17,extended,20260901_100010,20260923,248.898,7,7,23.105,0,,,Bootstrap extension from existing 16 rows
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-18,extended,20260901_100006,20260923,262.065,9,9,23.292,0,,,Bootstrap extension from existing 16 rows
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-19,extended,20260901_100012,20260923,248.64,6,6,23.241,0,,,Bootstrap extension from existing 16 rows
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-20,extended,20260901_100013,20260923,167.449,4,4,11.692,0,,,Bootstrap extension from existing 16 rows
+control_B_language_passive,对照组B：纯语言＋被动,SIM-B-21,extended,20260901_100005,20260923,168.619,5,5,12.743,0,,,Bootstrap extension from existing 16 rows

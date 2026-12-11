@@ -1,0 +1,4 @@
+﻿metric,metric_label,unit,n,friedman_chi2,df,p_value,kendalls_w,significant_0_05
+user_utterance_turns,用户发话回合数,次,21,37.097561,2,8.8e-09,0.883275,yes
+user_speech_s,用户累计说话时长,秒,21,32.666667,2,8.06e-08,0.777778,yes
+duration_s,完整实验持续时间,秒,21,32.666667,2,8.06e-08,0.777778,yes

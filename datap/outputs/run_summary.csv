@@ -1,0 +1,6 @@
+run_id,participant,duration_s,duration_min,total_turns,dialogue_turns,proactive_turns,proactive_ratio,dialogue_turns_per_min,mean_dialogue_latency_s,total_user_speech_s,visual_requests,confirmed_visual_requests,visual_success_rate,mean_vlm_latency_s,keyframe_count,trigger_frame_count,style_neutral,style_positive,style_care,style_sad,style_angry,schedule_base,schedule_after_user,schedule_motion_event,schedule_motion_event_priority,schedule_unknown
+20260813_163910_xkx1,xkx1,164.363,2.739,8,8,0,0.0,2.92,4.454,11.056,24,24,1.0,5.205,47,1,5,3,0,0,0,15,8,0,1,0
+20260813_164327_xkx2,xkx2,267.74,4.462,13,10,3,0.2308,2.241,5.047,16.225,36,35,0.9722,5.034,77,1,10,2,1,0,0,26,9,0,0,0
+20260814_154822_hn,hn,389.07,6.485,14,10,4,0.2857,1.542,6.118,20.828,47,47,1.0,5.93,95,3,12,1,1,0,0,34,10,0,3,0
+20260814_171114_ht,ht,394.321,6.572,17,15,2,0.1176,2.282,5.405,48.74,54,54,1.0,5.565,111,3,8,8,1,0,0,38,14,0,2,0
+20260817_193646_ds,ds,249.111,4.152,8,5,3,0.375,1.204,7.389,24.438,31,31,1.0,9.236,65,6,5,1,2,0,0,24,5,0,2,0

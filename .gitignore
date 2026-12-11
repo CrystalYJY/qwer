@@ -23,7 +23,6 @@ venv/
 /streaming_camera_outputs/
 /robot_experiments/
 /datap/archive/
-/datap/outputs/
 /datap/vlm_review_pages/
 *.log
 *.jsonl

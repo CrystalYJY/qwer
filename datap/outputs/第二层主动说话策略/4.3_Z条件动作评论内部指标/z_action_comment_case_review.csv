@@ -1,0 +1,6 @@
+﻿事件编号,用户,动作内容,VLM证据,动作评论文本,用户回应文本,评论恰当性人工标注,回应类型人工标注,是否选为典型案例,关键帧或图片路径,备注
+zac-003,user2,伸展手臂,双臂由头顶向两侧伸展,Did you just stretch your arms out like that to feel more comfortable?,,恰当,直接回应,,,
+zac-005,user2,举起右臂，像在挥手,举起右臂，像在挥手,Did you just give a friendly wave there?,,恰当,直接回应,,,
+zac-006,user3,拿小瓶靠近嘴边,拿小瓶靠近嘴边,Taking a sip after stretching—does that help you feel a bit better?,,恰当,直接回应,,,
+zac-010,user4,右手在下巴或颈部附近移动,右手在下巴或颈部附近移动,Are you all set to go now that you remembered your phone?,,恰当,无关发话,,,
+zac-013,user5,双手遮住口鼻，可能拿纸巾,双手遮住口鼻，可能拿纸巾,Are you feeling okay? Want me to grab something for you if needed?,,恰当,无关发话,,,

@@ -1,0 +1,13 @@
+﻿metric,metric_label,unit,comparison,left_condition,right_condition,n,n_effective,wilcoxon_w_min,p_raw,p_holm,rank_biserial,median_difference_left_minus_right,significant_holm_0_05
+long_silence_count,长沉默次数,次,X-Y,X,Y,21,12,33.5,0.7963867188,0.7963867188,0.141026,0.0,no
+long_silence_count,长沉默次数,次,X-Z,X,Z,21,18,22.5,0.003616333,0.0080566406,0.736842,1.0,yes
+long_silence_count,长沉默次数,次,Y-Z,Y,Z,21,13,5.5,0.0026855469,0.0080566406,0.879121,1.0,yes
+long_silence_total_s,长沉默累计时间,秒,X-Y,X,Y,21,21,53.0,0.0290145874,0.0290145874,0.541126,12.557,yes
+long_silence_total_s,长沉默累计时间,秒,X-Z,X,Z,21,21,1.0,1.9073e-06,5.722e-06,0.991342,38.789,yes
+long_silence_total_s,长沉默累计时间,秒,Y-Z,Y,Z,21,21,3.0,4.7684e-06,9.5367e-06,0.974026,27.128,yes
+longest_silence_s,最长沉默时间,秒,X-Y,X,Y,21,21,65.0,0.082195282,0.082195282,0.437229,4.301,no
+longest_silence_s,最长沉默时间,秒,X-Z,X,Z,21,21,10.0,4.1008e-05,0.000123024,0.91342,10.216,yes
+longest_silence_s,最长沉默时间,秒,Y-Z,Y,Z,21,21,19.0,0.000292778,0.000585556,0.835498,6.989,yes
+long_silence_ratio,长沉默时间占比,比例,X-Y,X,Y,21,21,0,9.537e-07,2.861e-06,1.0,0.1663,yes
+long_silence_ratio,长沉默时间占比,比例,X-Z,X,Z,21,21,0,9.537e-07,2.861e-06,1.0,0.3205,yes
+long_silence_ratio,长沉默时间占比,比例,Y-Z,Y,Z,21,21,0,9.537e-07,2.861e-06,1.0,0.1639,yes

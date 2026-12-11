@@ -1,0 +1,5 @@
+﻿metric,metric_label,unit,n,friedman_chi2,df,p_value,kendalls_w,significant_0_05
+long_silence_count,长沉默次数,次,21,13.0,2,0.0015034392,0.309524,yes
+long_silence_total_s,长沉默累计时间,秒,21,27.714286,2,9.592e-07,0.659864,yes
+longest_silence_s,最长沉默时间,秒,21,18.0,2,0.0001234098,0.428571,yes
+long_silence_ratio,长沉默时间占比,比例,21,42.0,2,8e-10,1.0,yes

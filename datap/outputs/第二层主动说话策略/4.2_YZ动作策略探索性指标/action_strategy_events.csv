@@ -1,0 +1,116 @@
+﻿条件,事件编号,用户,目标动作编号,动作类别,动作内容,是否规定动作,候选时刻_s,候选前沉默时长_s,动作评论文本,A_候选到用户发话_s,B_后续完整问答组数,C_后续对话持续时间_s,C_持续时间可用
+Y,y-act-001,user1,C1,C,伸展手臂,是,19.403,19.403,,24.013,3,91.333,是
+Y,y-act-002,user1,B1,B,拿起水杯喝水,是,48.677,17.902,,23.862,2,51.669,是
+Y,y-act-003,user1,A3,A,在纸上写几句话,是,81.735,13.798,,20.873,3,77.213,是
+Y,y-act-004,user2,B1,B,拿起水杯喝水,是,56.44,21.718,,19.478,2,48.429,是
+Y,y-act-005,user2,A2,A,阅读一张纸质资料,是,131.0,17.422,,22.142,3,62.002,是
+Y,y-act-006,user3,C1,C,伸展手臂,是,84.913,8.743,,21.898,1,61.832,是
+Y,y-act-007,user3,B2,B,拿起手机查看一下,是,372.459,23.564,,30.657,3,79.762,是
+Y,y-act-008,user4,B2,B,拿起手机查看一下,是,46.447,7.112,,22.151,1,36.625,是
+Y,y-act-009,user4,C4,C,站起来几秒钟,是,142.879,10.954,,32.698,3,84.463,是
+Y,y-act-010,user4,D5,D,拿起文件查看,是,229.859,14.866,,39.38,2,68.102,是
+Y,y-act-011,user4,A4,A,使用键盘或鼠标操作,是,409.384,21.832,,22.217,2,50.571,是
+Y,y-act-012,user5,B3,B,拿起一支笔或小物件观察,是,11.958,10.912,,14.009,2,45.764,是
+Y,y-act-013,user5,A4,A,使用键盘或鼠标操作,是,171.543,25.074,,21.177,2,71.335,是
+Y,y-act-014,user5,C1,C,伸展手臂,是,255.556,14.119,,44.072,1,41.194,是
+Y,y-act-015,user6,D2,D,翻看几张纸,是,59.466,20.331,,29.555,3,56.783,是
+Y,y-act-016,user7,D4,D,把几件东西摆整齐,是,60.393,23.717,,16.639,3,53.21,是
+Y,y-act-017,user7,C4,C,站起来几秒钟,是,132.233,21.217,,38.826,1,33.05,是
+Y,y-act-018,user7,B3,B,拿起一支笔或小物件观察,是,268.164,17.197,,31.172,1,26.878,是
+Y,y-act-019,user8,C2,C,揉揉肩膀或脖子,是,57.492,23.829,,11.253,2,50.057,是
+Y,y-act-020,user8,B4,B,拿起一张纸或文件查看,是,125.023,19.448,,16.222,2,63.012,是
+Y,y-act-021,user8,D2,D,翻看几张纸,是,203.232,6.902,,26.539,2,63.612,是
+Y,y-act-022,user8,A5,A,低头查看桌面资料或物品,是,296.391,13.97,,13.243,2,60.749,是
+Y,y-act-023,user9,A3,A,在纸上写几句话,是,223.093,17.939,,17.789,2,51.491,是
+Y,y-act-024,user10,C1,C,伸展手臂,是,70.089,9.77,,26.686,1,47.868,是
+Y,y-act-025,user10,A3,A,在纸上写几句话,是,222.025,19.797,,21.7,2,68.76,是
+Y,y-act-026,user10,B4,B,拿起一张纸或文件查看,是,285.901,24.68,,8.0,2,57.561,是
+Y,y-act-027,user11,D2,D,翻看几张纸,是,59.896,17.246,,24.485,2,50.972,是
+Y,y-act-028,user11,C2,C,揉揉肩膀或脖子,是,127.762,10.992,,20.136,1,49.852,是
+Y,y-act-029,user11,A4,A,使用键盘或鼠标操作,是,203.683,23.656,,14.323,2,58.872,是
+Y,y-act-030,user12,A4,A,使用键盘或鼠标操作,是,131.826,7.497,,35.236,2,62.307,是
+Y,y-act-031,user12,D4,D,把几件东西摆整齐,是,204.015,18.276,,20.353,1,33.307,是
+Y,y-act-032,user12,B4,B,拿起一张纸或文件查看,是,277.78,10.351,,24.805,1,27.306,是
+Y,y-act-033,user13,B5,B,把桌面上的一个物品移动到另一侧,是,77.393,15.071,,35.319,1,39.986,是
+Y,y-act-034,user13,C2,C,揉揉肩膀或脖子,是,199.813,17.924,,23.916,1,44.095,是
+Y,y-act-035,user13,D5,D,拿起文件查看,是,293.905,23.194,,28.579,1,37.844,是
+Y,y-act-036,user14,A2,A,阅读一张纸质资料,是,73.306,12.56,,26.927,2,55.214,是
+Y,y-act-037,user14,B2,B,拿起手机查看一下,是,122.127,16.037,,28.346,2,69.473,是
+Y,y-act-038,user14,C5,C,转头看看房间其他方向,是,195.902,20.349,,19.565,2,68.798,是
+Y,y-act-039,user14,D4,D,把几件东西摆整齐,是,274.45,24.039,,27.585,1,45.259,是
+Y,y-act-040,user15,A2,A,阅读一张纸质资料,是,77.307,14.801,,27.623,1,39.773,是
+Y,y-act-041,user15,C5,C,转头看看房间其他方向,是,120.7,24.013,,15.105,3,68.134,是
+Y,y-act-042,user15,B1,B,拿起水杯喝水,是,290.968,19.645,,32.404,2,46.961,是
+Y,y-act-043,user16,C3,C,靠在椅背上放松一下,是,207.54,7.187,,22.157,1,48.942,是
+Y,y-act-044,user17,B5,B,把桌面上的一个物品移动到另一侧,是,68.753,27.265,,16.855,2,76.887,是
+Y,y-act-045,user17,C5,C,转头看看房间其他方向,是,119.028,10.69,,26.709,1,16.708,是
+Y,y-act-046,user17,A1,A,看电脑屏幕一段时间,是,223.002,22.131,,32.727,2,57.984,是
+Y,y-act-047,user18,A1,A,看电脑屏幕一段时间,是,148.376,23.983,,23.925,2,75.689,是
+Y,y-act-048,user18,C4,C,站起来几秒钟,是,218.835,11.738,,20.428,2,50.153,是
+Y,y-act-049,user18,B4,B,拿起一张纸或文件查看,是,295.17,9.523,,24.28,2,64.986,是
+Y,y-act-050,user19,D3,D,整理桌面上的物品,是,69.817,19.301,,28.204,1,25.291,是
+Y,y-act-051,user19,C3,C,靠在椅背上放松一下,是,141.777,16.209,,18.069,2,53.393,是
+Y,y-act-052,user19,A1,A,看电脑屏幕一段时间,是,285.082,8.009,,25.695,2,49.723,是
+Y,y-act-053,user20,C2,C,揉揉肩膀或脖子,是,60.799,19.426,,11.142,3,66.737,是
+Y,y-act-054,user20,A5,A,低头查看桌面资料或物品,是,151.354,10.731,,26.09,2,67.378,是
+Y,y-act-055,user20,B2,B,拿起手机查看一下,是,217.566,14.186,,19.841,2,63.648,是
+Y,y-act-056,user20,D2,D,翻看几张纸,是,279.623,23.172,,21.016,2,49.398,是
+Y,y-act-057,user21,D5,D,拿起文件查看,是,77.967,25.403,,14.757,3,78.679,是
+Y,y-act-058,user21,B3,B,拿起一支笔或小物件观察,是,134.353,18.139,,32.829,3,78.588,是
+Y,y-act-059,user21,C3,C,靠在椅背上放松一下,是,200.447,22.073,,20.109,2,37.185,是
+Y,y-act-060,user21,A1,A,看电脑屏幕一段时间,是,286.175,14.768,,16.66,1,21.222,是
+Z,z-act-001,user1,C1,C,伸展手臂,是,17.405,17.405,You just took a moment to 伸展手臂. Would you like a short break?,15.547,4,101.487,是
+Z,z-act-002,user1,B1,B,拿起水杯喝水,是,46.55,17.404,You just finished 拿起水杯喝水. Is there anything you would like me to help with?,19.038,3,100.58,是
+Z,z-act-003,user2,C1,C,伸展手臂,是,24.12,,Did you just stretch your arms out like that to feel more comfortable?,18.557,2,,否
+Z,z-act-004,user2,A2,A,阅读一张纸质资料,是,128.633,17.62,I noticed you were 阅读一张纸质资料. Would you like to talk through what you are working on?,18.54,5,114.963,是
+Z,z-act-005,user2,自由动作,自由动作,举起右臂，像在挥手,否,203.383,,Did you just give a friendly wave there?,17.859,1,,否
+Z,z-act-006,user3,自由动作,自由动作,拿小瓶靠近嘴边,否,114.243,,Taking a sip after stretching—does that help you feel a bit better?,20.383,2,,否
+Z,z-act-007,user3,B2,B,拿起手机查看一下,是,367.727,23.823,You just finished 拿起手机查看一下. Is there anything you would like me to help with?,14.332,3,87.603,是
+Z,z-act-008,user4,B2,B,拿起手机查看一下,是,43.968,8.02,You just finished 拿起手机查看一下. Is there anything you would like me to help with?,18.221,3,80.422,是
+Z,z-act-009,user4,C4,C,站起来几秒钟,是,141.414,10.724,You just took a moment to 站起来几秒钟. Would you like a short break?,16.927,4,85.613,是
+Z,z-act-010,user4,自由动作,自由动作,右手在下巴或颈部附近移动,否,394.321,,Are you all set to go now that you remembered your phone?,67.075,1,,否
+Z,z-act-011,user4,A4,A,使用键盘或鼠标操作,是,410.919,22.623,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?,16.676,2,63.407,是
+Z,z-act-012,user5,B3,B,拿起一支笔或小物件观察,是,9.151,9.151,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?,20.918,3,90.957,是
+Z,z-act-013,user5,自由动作,自由动作,双手遮住口鼻，可能拿纸巾,否,34.096,,Are you feeling okay? Want me to grab something for you if needed?,21.794,1,,否
+Z,z-act-014,user5,A4,A,使用键盘或鼠标操作,是,169.158,25.845,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?,20.376,3,84.922,是
+Z,z-act-015,user5,C1,C,伸展手臂,是,253.81,14.696,You just took a moment to 伸展手臂. Would you like a short break?,12.063,2,62.745,是
+Z,z-act-016,user6,D2,D,翻看几张纸,是,57.82,20.574,You have just been 翻看几张纸. Is the desk arrangement working better now?,19.461,3,90.929,是
+Z,z-act-017,user7,D4,D,把几件东西摆整齐,是,59.633,23.296,You have just been 把几件东西摆整齐. Is the desk arrangement working better now?,20.084,2,57.255,是
+Z,z-act-018,user7,C4,C,站起来几秒钟,是,128.211,19.851,I noticed you were 站起来几秒钟. Are you feeling a little more comfortable now?,19.974,4,98.255,是
+Z,z-act-019,user7,B3,B,拿起一支笔或小物件观察,是,264.508,16.567,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?,18.121,4,82.76,是
+Z,z-act-020,user8,C2,C,揉揉肩膀或脖子,是,57.762,23.446,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?,19.0,4,102.204,是
+Z,z-act-021,user8,B4,B,拿起一张纸或文件查看,是,124.141,19.462,You just finished 拿起一张纸或文件查看. Is there anything you would like me to help with?,16.934,4,104.375,是
+Z,z-act-022,user9,A3,A,在纸上写几句话,是,218.92,18.044,I noticed you were 在纸上写几句话. Would you like to talk through what you are working on?,15.648,2,65.329,是
+Z,z-act-023,user9,C3,C,靠在椅背上放松一下,是,274.548,26.303,I noticed you were 靠在椅背上放松一下. Are you feeling a little more comfortable now?,19.079,4,83.393,是
+Z,z-act-024,user10,A3,A,在纸上写几句话,是,220.243,21.312,You seem focused on 在纸上写几句话. Is everything going smoothly?,15.388,2,73.605,是
+Z,z-act-025,user10,B4,B,拿起一张纸或文件查看,是,283.03,25.323,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?,16.698,2,72.254,是
+Z,z-act-026,user11,C2,C,揉揉肩膀或脖子,是,123.622,10.778,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?,17.941,3,71.501,是
+Z,z-act-027,user11,A4,A,使用键盘或鼠标操作,是,204.923,24.744,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?,18.386,3,71.482,是
+Z,z-act-028,user12,A4,A,使用键盘或鼠标操作,是,129.823,5.979,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?,19.932,3,81.429,是
+Z,z-act-029,user12,D4,D,把几件东西摆整齐,是,200.719,19.313,I noticed you were 把几件东西摆整齐. Did you find everything you were looking for?,14.547,4,104.608,是
+Z,z-act-030,user12,B4,B,拿起一张纸或文件查看,是,278.876,12.204,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?,16.646,2,67.416,是
+Z,z-act-031,user13,B5,B,把桌面上的一个物品移动到另一侧,是,73.614,14.278,I noticed you were 把桌面上的一个物品移动到另一侧. Did you find what you needed?,17.91,1,43.689,是
+Z,z-act-032,user13,C2,C,揉揉肩膀或脖子,是,197.463,16.779,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?,15.946,3,79.937,是
+Z,z-act-033,user13,D5,D,拿起文件查看,是,293.348,22.352,You have just been 拿起文件查看. Is the desk arrangement working better now?,15.334,3,65.137,是
+Z,z-act-034,user14,A2,A,阅读一张纸质资料,是,69.895,14.202,You seem focused on 阅读一张纸质资料. Is everything going smoothly?,17.138,3,113.139,是
+Z,z-act-035,user14,B2,B,拿起手机查看一下,是,118.772,18.156,You just finished 拿起手机查看一下. Is there anything you would like me to help with?,18.807,3,70.426,是
+Z,z-act-036,user14,C5,C,转头看看房间其他方向,是,193.244,19.884,You just took a moment to 转头看看房间其他方向. Would you like a short break?,21.179,2,74.4,是
+Z,z-act-037,user14,D4,D,把几件东西摆整齐,是,271.409,24.729,You have just been 把几件东西摆整齐. Is the desk arrangement working better now?,20.938,2,86.144,是
+Z,z-act-038,user15,B1,B,拿起水杯喝水,是,288.833,20.919,You just finished 拿起水杯喝水. Is there anything you would like me to help with?,15.69,3,72.117,是
+Z,z-act-039,user16,C3,C,靠在椅背上放松一下,是,208.407,6.992,I noticed you were 靠在椅背上放松一下. Are you feeling a little more comfortable now?,18.816,3,55.841,是
+Z,z-act-040,user17,B5,B,把桌面上的一个物品移动到另一侧,是,67.137,27.169,I noticed you were 把桌面上的一个物品移动到另一侧. Did you find what you needed?,15.054,1,29.846,是
+Z,z-act-041,user17,A1,A,看电脑屏幕一段时间,是,219.544,22.516,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?,20.608,3,76.708,是
+Z,z-act-042,user18,A1,A,看电脑屏幕一段时间,是,148.785,25.47,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?,20.057,1,45.02,是
+Z,z-act-043,user18,C4,C,站起来几秒钟,是,218.967,13.14,I noticed you were 站起来几秒钟. Are you feeling a little more comfortable now?,15.22,4,84.698,是
+Z,z-act-044,user18,B4,B,拿起一张纸或文件查看,是,293.612,8.051,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?,15.678,3,87.881,是
+Z,z-act-045,user19,D3,D,整理桌面上的物品,是,66.68,19.602,You have just been 整理桌面上的物品. Is the desk arrangement working better now?,21.378,3,79.383,是
+Z,z-act-046,user19,C3,C,靠在椅背上放松一下,是,138.765,15.282,You just took a moment to 靠在椅背上放松一下. Would you like a short break?,18.966,5,105.33,是
+Z,z-act-047,user19,A1,A,看电脑屏幕一段时间,是,282.785,8.885,I noticed you were 看电脑屏幕一段时间. Would you like to talk through what you are working on?,17.113,2,58.101,是
+Z,z-act-048,user20,C2,C,揉揉肩膀或脖子,是,58.927,17.758,I noticed you were 揉揉肩膀或脖子. Are you feeling a little more comfortable now?,17.671,5,112.982,是
+Z,z-act-049,user20,A5,A,低头查看桌面资料或物品,是,148.454,11.126,I noticed you were 低头查看桌面资料或物品. Would you like to talk through what you are working on?,17.481,2,32.021,是
+Z,z-act-050,user20,B2,B,拿起手机查看一下,是,213.283,15.639,You just finished 拿起手机查看一下. Is there anything you would like me to help with?,16.855,4,109.65,是
+Z,z-act-051,user20,D2,D,翻看几张纸,是,280.752,22.735,I noticed you were 翻看几张纸. Did you find everything you were looking for?,17.984,3,105.432,是
+Z,z-act-052,user21,D5,D,拿起文件查看,是,76.312,26.916,You have just been 拿起文件查看. Is the desk arrangement working better now?,16.076,5,127.616,是
+Z,z-act-053,user21,B3,B,拿起一支笔或小物件观察,是,132.79,16.83,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?,17.067,3,63.621,是
+Z,z-act-054,user21,C3,C,靠在椅背上放松一下,是,196.622,20.894,You just took a moment to 靠在椅背上放松一下. Would you like a short break?,19.682,2,59.627,是
+Z,z-act-055,user21,A1,A,看电脑屏幕一段时间,是,284.301,14.801,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?,16.186,1,67.283,是
