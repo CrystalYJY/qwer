@@ -1,4 +1,0 @@
-﻿condition_code,condition_label,data_status,n,total_turns_mean,total_turns_median,total_turns_min,total_turns_max,duration_s_mean,duration_s_median,duration_s_min,duration_s_max,user_speech_s_mean,user_speech_s_median,user_speech_s_min,user_speech_s_max
-experimental_full,实验组：完整系统,observed,21,14.095,13.0,9.0,20.0,353.84,356.4,210.5,475.3,33.573,33.4,24.058,46.336
-control_A_visual_passive,对照组A：视觉＋被动,simulated,21,8.81,9.0,5.0,13.0,266.085,275.0,182.355,340.0,23.959,24.053,15.2,32.827
-control_B_language_passive,对照组B：纯语言＋被动,simulated,21,5.619,6.0,3.0,9.0,204.461,230.0,142.0,262.065,17.656,20.5,10.1,24.0

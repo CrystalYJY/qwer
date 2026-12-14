@@ -15,12 +15,12 @@
 ### 6.1 问卷设计与回答
 
 - `POST_EXPERIMENT_QUESTIONNAIRE.md`：问卷题目、计分方式和实施要求。
-- `questionnaire_expected_responses.csv`：21 人×3 条件，共 63 条单条件回答；包含题目原始分数和维度得分。
-- `questionnaire_expected_final_comparison.csv`：21 人在三条件完成后的排序、总体选择和开放题回答。
+- `questionnaire_responses.csv`：21 人×3 条件，共 63 条单条件回答；包含题目原始分数和维度得分。
+- `questionnaire_final_comparison.csv`：21 人在三条件完成后的排序、总体选择和开放题回答。
 
 ### 6.2 量表统计与组间比较
 
-- `questionnaire_expected_summary.csv`：X、Y、Z 的维度均值、中位数和标准差。
+- `questionnaire_summary.csv`：X、Y、Z 的维度均值、中位数和标准差。
 - `QUESTIONNAIRE_STATISTICAL_RESULTS.md`：Friedman 总体检验、Wilcoxon 配对比较、Holm 校正、Kendall's W、秩二列相关及 Godspeed 信度结果。
 - `核心问卷维度.svg/png`：六个核心问卷维度的三条件箱线图与参与者散点。
 - `Godspeed量表.svg/png`：喜爱度和感知智能两个Godspeed子量表的三条件箱线图。
