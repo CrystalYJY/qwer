@@ -4,13 +4,14 @@
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import Future, ThreadPoolExecutor
 import json
 import re
 import shutil
 import time
 from datetime import datetime
 from pathlib import Path
+from threading import Thread
 from typing import List, Optional
 
 import numpy as np
@@ -232,7 +233,7 @@ def main() -> None:
     p.add_argument("--dialogue-user-deadline-s", type=float, default=12.0,
                    help="Emit a local fallback if a user-facing LLM request is still pending after this time.")
     p.add_argument("--dialogue-proactive-deadline-s", type=float, default=8.0,
-                   help="Discard a proactive LLM response which is no longer timely after this time.")
+                    help="Discard pending action comments after this time. Silence check-ins wait for the original result.")
     p.add_argument("--dialogue-output-mode", choices=["english"], default="english")
     p.add_argument("--dialogue-turn-delay-s", type=float, default=1.4)
     p.add_argument("--baidu-translate-replies", action="store_true",
@@ -439,9 +440,22 @@ def main() -> None:
     logger.log(0.0, "ASR_READY", f"engine={args.asr_engine} mic={args.mic_device}", channel="dialogue")
     logger.log(0.0, "LOG_FILES", f"vision={logger.vision_log} dialogue={logger.dialogue_log}", channel="system")
 
-    def request_llm(prompt: str) -> str:
-        # One bounded network attempt.  The main real-time loop never waits on it.
-        return dialogue_client.reply(prompt, retries=0).strip()
+    def request_llm(prompt: str, *, wait_for_response: bool = False) -> str:
+        # The main real-time loop never waits on the network.
+        return dialogue_client.reply(prompt, retries=0, wait_for_response=wait_for_response).strip()
+
+    def submit_silence_checkin(prompt: str) -> Future:
+        future = Future()
+
+        def complete() -> None:
+            try:
+                future.set_result(request_llm(prompt, wait_for_response=True))
+            except Exception as exc:
+                future.set_exception(exc)
+
+        # Unlike executor workers, a pending cloud read must not hold up exit.
+        Thread(target=complete, name="silence_checkin_llm", daemon=True).start()
+        return future
 
     def queue_translation(turn: dict, now_t: float) -> None:
         if translation_client is None:
@@ -513,6 +527,8 @@ def main() -> None:
 
         logger.log(now_t, "PROACTIVE_SELECTED", f"{trigger_source} | {decision.proactive_type} | score={decision.score}", channel="dialogue")
         logger.log(now_t, "PROACTIVE_TRIGGER", f"{decision.proactive_type} | score={decision.score} | {decision.reason}", channel="dialogue")
+        wait_for_response = decision.proactive_type == "general_checkin"
+        interaction_revision = proactive_policy.state.interaction_revision
         proactive_policy.on_proactive_request(now_t, decision.proactive_type)
         prompt = build_proactive_prompt(
             decision,
@@ -522,12 +538,18 @@ def main() -> None:
             max_dialogue_turns=args.max_dialogue_turns,
         )
         visual_observation = context.get("current_visual_observation") or {}
+        future = (
+            submit_silence_checkin(prompt) if wait_for_response
+            else proactive_dialogue_executor.submit(request_llm, prompt)
+        )
         pending_proactive_job = {
-            "future": proactive_dialogue_executor.submit(request_llm, prompt), "started_t": now_t,
+            "future": future,
+            "started_t": now_t, "interaction_revision": interaction_revision,
             "context": context, "decision": decision, "trigger_source": trigger_source,
             "visual_event_id": str(visual_observation.get("event_id") or ""),
         }
-        logger.log(now_t, "DIALOGUE_REQUEST", f"proactive | deadline={args.dialogue_proactive_deadline_s:.1f}s", channel="dialogue")
+        wait_info = "wait for original response" if wait_for_response else f"deadline={args.dialogue_proactive_deadline_s:.1f}s"
+        logger.log(now_t, "DIALOGUE_REQUEST", f"proactive | {wait_info}", channel="dialogue")
         return True
 
     def dispatch_user_dialogue(now_t: float, user_text: str, user_speech_duration: float, context: dict) -> dict:
@@ -581,7 +603,8 @@ def main() -> None:
                 write_state(output_dir, dialogue_log, vlm_evidence_log); pending_user_job = None
         if pending_proactive_job is not None:
             job = pending_proactive_job
-            if not job["future"].done() and now_t - job["started_t"] >= args.dialogue_proactive_deadline_s:
+            is_checkin = job["decision"].proactive_type == "general_checkin"
+            if not is_checkin and not job["future"].done() and now_t - job["started_t"] >= args.dialogue_proactive_deadline_s:
                 logger.log(now_t, "PROACTIVE_DROP", "deadline exceeded; wait for in-flight request before another proactive attempt", channel="dialogue")
                 stale_proactive_jobs.append(job)
                 pending_proactive_job = None
@@ -590,7 +613,14 @@ def main() -> None:
                 except Exception as exc:
                     logger.log(now_t, "DIALOGUE_ERR", repr(exc), channel="dialogue"); raw = ""
                 invalid = proactive_policy.state.asr_active or pending_user_turn or pending_user_job or not asr_queue.queue.empty() or now_t < robot_output_busy_until
-                if not raw or invalid:
+                skip_reason = ""
+                if is_checkin and raw:
+                    skip_reason = proactive_policy.checkin_result_skip_reason(
+                        job["context"], now_t - job["started_t"], job["interaction_revision"]
+                    )
+                if skip_reason:
+                    logger.log(now_t, "PROACTIVE_DROP", skip_reason, channel="dialogue")
+                elif not raw or invalid:
                     logger.log(now_t, "PROACTIVE_DROP", "user/asr/tts activity or request failure", channel="dialogue")
                 else:
                     reply, style = parse_robot_reply_payload(raw, default_style=style_from_comment_style(comment_style_from_context(job["context"])))

@@ -39,6 +39,8 @@ class ProactivePolicyState:
     last_user_turn_time: float = 0.0
     last_robot_reply_time: float = -1e9
     last_general_checkin_time: float = -1e9
+    general_checkin_attempted: bool = False
+    interaction_revision: int = 0
     proactive_count: int = 0
     asr_active: bool = False
     tts_playing: bool = False
@@ -67,11 +69,14 @@ class ProactivePolicy:
     def on_asr_status(self, kind: str, now: float) -> None:
         if kind == "ASR_SPEECH":
             self.state.asr_active = True
+            self.state.interaction_revision += 1
         elif kind in {"ASR_TEXT", "USER_ASR", "ASR_EMPTY", "ASR_TIMEOUT", "ASR_ERROR", "ASR_CLOSED"}:
             self.state.asr_active = False
 
     def on_user_turn(self, text: str, now: float) -> None:
         self.state.last_user_turn_time = now
+        self.state.general_checkin_attempted = False
+        self.state.interaction_revision += 1
 
     def on_user_dialogue_turn(self, text: str, now: float) -> None:
         self.on_user_turn(text, now)
@@ -80,6 +85,9 @@ class ProactivePolicy:
 
     def on_robot_reply(self, now: float, proactive_type: str = "", visual_event_id: str = "") -> None:
         self.state.last_robot_reply_time = now
+        self.state.interaction_revision += 1
+        if proactive_type != "general_checkin":
+            self.state.general_checkin_attempted = False
         if proactive_type:
             self.state.proactive_count += 1
             if proactive_type == "salient_action_comment":
@@ -90,13 +98,23 @@ class ProactivePolicy:
             self.state.last_proactive_visual_event_id = visual_event_id
 
     def on_proactive_request(self, now: float, proactive_type: str) -> None:
-        """Start cooldown at dispatch, including when a slow cloud reply is dropped.
-
-        Otherwise a timed check-in that exceeds its deadline is immediately
-        retried every polling cycle while the user is still silent.
-        """
+        """Consume this silence opportunity as soon as a check-in is sent."""
         if proactive_type == "general_checkin":
             self.state.last_general_checkin_time = now
+            self.state.general_checkin_attempted = True
+
+    def checkin_result_skip_reason(
+        self, dialogue_context: Dict, elapsed_s: float, interaction_revision: int
+    ) -> str:
+        if self.state.interaction_revision != interaction_revision:
+            return "interaction_resumed"
+        gate = self._can_speak(dialogue_context)
+        if gate:
+            return gate
+        age = dialogue_context["current_visual_observation"].get("age_s")
+        if age is not None and float(age) + elapsed_s > self.max_visual_age_s:
+            return "visual_context_expired_while_waiting"
+        return ""
 
     def decide(
         self,
@@ -104,9 +122,11 @@ class ProactivePolicy:
         now: float,
         trigger_source: str = "visual_event",
     ) -> ProactiveDecision:
-        gate = self._can_speak(dialogue_context, now)
+        gate = self._can_speak(dialogue_context)
         if gate:
             return ProactiveDecision(False, skip_reason=gate)
+        if trigger_source == "timer" and self.state.general_checkin_attempted:
+            return ProactiveDecision(False, skip_reason="already_attempted_in_this_silence")
 
         signals = self._extract_signals(dialogue_context, now)
         if trigger_source == "visual_event" and self.state.action_lock_turns_remaining > 0:
@@ -218,7 +238,7 @@ class ProactivePolicy:
             )
         return candidates
 
-    def _can_speak(self, dialogue_context: Dict, now: float) -> str:
+    def _can_speak(self, dialogue_context: Dict) -> str:
         if self.state.asr_active:
             return "asr_active"
         if self.state.tts_playing:

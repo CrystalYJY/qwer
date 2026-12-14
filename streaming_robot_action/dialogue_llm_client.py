@@ -43,8 +43,17 @@ class DialogueLLMClient:
             kwargs["http_client"] = httpx.Client(trust_env=False, timeout=timeout_s if timeout_s else None)
         self.client = OpenAI(**kwargs)
         self.model = model
+        self.timeout_s = timeout_s
 
-    def reply(self, prompt: str, retries: int = 2) -> str:
+    def reply(self, prompt: str, retries: int = 2, *, wait_for_response: bool = False) -> str:
+        request_options = {}
+        if wait_for_response:
+            import httpx
+
+            # A slow model shouldn't cause a new check-in. Keep the
+            # connection, write and pool timeouts, but don't limit reading.
+            transport_timeout = self.timeout_s if self.timeout_s and self.timeout_s > 0 else None
+            request_options["timeout"] = httpx.Timeout(transport_timeout, read=None)
         last_error = None
         for attempt in range(max(1, retries + 1)):
             try:
@@ -62,6 +71,7 @@ class DialogueLLMClient:
                         }
                     ],
                     temperature=0.4,
+                    **request_options,
                 )
                 return getattr(resp, "output_text", "") or ""
             except Exception as exc:
