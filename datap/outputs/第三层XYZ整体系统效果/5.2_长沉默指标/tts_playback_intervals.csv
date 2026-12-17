@@ -1,0 +1,279 @@
+﻿tts_id_full,user,condition,tts_id,kind,tts_start_s,tts_end_s,tts_duration_s,text
+user1-Z-tts-01,user1,Z,1,动作评论,19.53,26.69,7.16,You just took a moment to 伸展手臂. Would you like a short break?
+user1-Z-tts-02,user1,Z,2,普通回复,26.881,35.762,8.881,"Glad to hear you're feeling better! I noticed you stretched your arms up earlier, which might have helped with that improvement."
+user1-Z-tts-03,user1,Z,3,普通回复,45.931,50.933,5.002,Glad you agree! I'm glad you're feeling better too.
+user1-Z-tts-04,user1,Z,4,动作评论,50.476,58.27,7.794,You just finished 拿起水杯喝水. Is there anything you would like me to help with?
+user1-Z-tts-05,user1,Z,5,普通回复,65.656,73.481,7.825,Glad you're feeling better and finished your water—time to start studying! Enjoy your learning session!
+user1-Z-tts-06,user1,Z,6,普通回复,82.705,94.322,11.617,"Great to hear you're ready to start your morning learning session! Since you're already at your desk with a pen, let's get started—what would you like to focus on first?"
+user1-Z-tts-07,user1,Z,7,普通回复,109.718,122.265,12.547,"Sure, let's keep going with your learning session. What would you like to focus on next?"
+user1-Z-tts-08,user1,Z,8,普通回复,142.163,156.953,14.79,It sounds like you're feeling tired right now and don't want to talk about more things. That's totally okay—taking a short break to rest would be a good idea. Let me know if you'd like to chat later when you feel better.
+user1-Z-tts-09,user1,Z,9,普通回复,167.771,174.141,6.37,"Okay, I'll check back with you later when you feel better. Take your time!"
+user10-Z-tts-01,user10,Z,1,普通回复,28.943,38.58,9.637,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user10-Z-tts-02,user10,Z,2,普通回复,72.069,78.447,6.378,"I noticed that you were stretching your arms, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user10-Z-tts-03,user10,Z,3,沉默主动搭话,104.062,112.388,8.326,我注意到你一直安静地坐着，像是在整理思路。需要我陪你一起想想吗？
+user10-Z-tts-04,user10,Z,4,普通回复,131.012,137.663,6.651,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user10-Z-tts-05,user10,Z,5,普通回复,163.764,172.723,8.959,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user10-Z-tts-06,user10,Z,6,普通回复,166.327,177.121,10.794,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user10-Z-tts-07,user10,Z,7,普通回复,221.008,227.314,6.306,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user10-Z-tts-08,user10,Z,8,动作评论,222.858,228.24,5.382,You seem focused on 在纸上写几句话. Is everything going smoothly?
+user10-Z-tts-09,user10,Z,9,普通回复,255.055,264.79,9.735,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user10-Z-tts-10,user10,Z,10,动作评论,285.748,291.919,6.171,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?
+user10-Z-tts-11,user10,Z,11,普通回复,286.4,296.955,10.555,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user11-Z-tts-01,user11,Z,1,普通回复,58.457,68.107,9.65,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user11-Z-tts-02,user11,Z,2,沉默主动搭话,94.094,102.939,8.845,这段时间你都在桌前保持专注，节奏看起来不快不慢。现在感觉怎么样？
+user11-Z-tts-03,user11,Z,3,普通回复,122.551,133.128,10.577,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user11-Z-tts-04,user11,Z,4,普通回复,123.414,128.634,5.22,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user11-Z-tts-05,user11,Z,5,动作评论,127.584,134.978,7.394,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?
+user11-Z-tts-06,user11,Z,6,沉默主动搭话,141.942,147.515,5.573,刚才几次看到你都比较平静，似乎在专心做自己的事情。有什么需要我帮忙的吗？
+user11-Z-tts-07,user11,Z,7,普通回复,203.418,212.316,8.898,"I noticed that you were using the keyboard or mouse and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user11-Z-tts-08,user11,Z,8,动作评论,209.363,215.882,6.519,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?
+user11-Z-tts-09,user11,Z,9,沉默主动搭话,226.075,232.309,6.234,你这会儿看起来有点若有所思，姿势也比较放松。是想休息一下，还是聊聊刚才在想什么？
+user11-Z-tts-10,user11,Z,10,普通回复,281.733,291.541,9.808,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user11-Z-tts-11,user11,Z,11,普通回复,299.518,309.869,10.351,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user11-Z-tts-12,user11,Z,12,普通回复,335.096,343.047,7.951,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user12-Z-tts-01,user12,Z,1,普通回复,48.384,56.886,8.502,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user12-Z-tts-02,user12,Z,2,普通回复,98.829,104.427,5.598,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user12-Z-tts-03,user12,Z,3,普通回复,129.944,139.283,9.339,"I noticed that you were using the keyboard or mouse and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user12-Z-tts-04,user12,Z,4,动作评论,132.395,137.364,4.969,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?
+user12-Z-tts-05,user12,Z,5,普通回复,182.102,190.805,8.703,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user12-Z-tts-06,user12,Z,6,普通回复,196.571,205.429,8.858,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user12-Z-tts-07,user12,Z,7,普通回复,202.163,211.709,9.546,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user12-Z-tts-08,user12,Z,8,动作评论,202.806,207.663,4.857,I noticed you were 把几件东西摆整齐. Did you find everything you were looking for?
+user12-Z-tts-09,user12,Z,9,动作评论,281.594,288.733,7.139,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?
+user12-Z-tts-10,user12,Z,10,普通回复,281.718,290.205,8.487,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user12-Z-tts-11,user12,Z,11,普通回复,299.804,309.728,9.924,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user12-Z-tts-12,user12,Z,12,普通回复,323.023,329.477,6.454,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user13-Z-tts-01,user13,Z,1,普通回复,56.413,63.279,6.866,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user13-Z-tts-02,user13,Z,2,普通回复,66.742,73.928,7.186,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user13-Z-tts-03,user13,Z,3,普通回复,74.875,81.009,6.134,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user13-Z-tts-04,user13,Z,4,动作评论,76.437,82.395,5.958,I noticed you were 把桌面上的一个物品移动到另一侧. Did you find what you needed?
+user13-Z-tts-05,user13,Z,5,沉默主动搭话,91.849,100.627,8.778,这段时间你好像一直在安静地关注桌面上的事情。进展还符合你的预期吗？
+user13-Z-tts-06,user13,Z,6,普通回复,103.339,113.312,9.973,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user13-Z-tts-07,user13,Z,7,普通回复,119.552,130.306,10.754,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user13-Z-tts-08,user13,Z,8,普通回复,123.583,133.988,10.405,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user13-Z-tts-09,user13,Z,9,普通回复,146.762,156.424,9.662,"I noticed that you were reading printed material and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user13-Z-tts-10,user13,Z,10,普通回复,195.969,206.491,10.522,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user13-Z-tts-11,user13,Z,11,动作评论,199.772,206.176,6.404,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?
+user13-Z-tts-12,user13,Z,12,普通回复,291.775,297.394,5.619,"I noticed that you were picking up a document to read it, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user13-Z-tts-13,user13,Z,13,动作评论,296.932,302.781,5.849,You have just been 拿起文件查看. Is the desk arrangement working better now?
+user13-Z-tts-14,user13,Z,14,普通回复,303.532,312.604,9.072,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user14-Z-tts-01,user14,Z,1,普通回复,48.871,55.147,6.276,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user14-Z-tts-02,user14,Z,2,普通回复,58.277,68.543,10.266,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user14-Z-tts-03,user14,Z,3,普通回复,71.208,76.818,5.61,"I noticed that you were reading printed material and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user14-Z-tts-04,user14,Z,4,动作评论,73.988,78.849,4.861,You seem focused on 阅读一张纸质资料. Is everything going smoothly?
+user14-Z-tts-05,user14,Z,5,沉默主动搭话,112.94,118.18,5.24,我看到你保持了好一会儿的专注，偶尔会停下来想一想。要不要一起理清下一步？
+user14-Z-tts-06,user14,Z,6,普通回复,118.97,128.092,9.122,"I noticed that you were checking your phone a moment ago. It looks like you may be taking a brief pause. Are you ready to continue what you were doing, or would you rather talk for a little while first?"
+user14-Z-tts-07,user14,Z,7,动作评论,121.2,128.185,6.985,You just finished 拿起手机查看一下. Is there anything you would like me to help with?
+user14-Z-tts-08,user14,Z,8,普通回复,156.505,162.855,6.35,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user14-Z-tts-09,user14,Z,9,普通回复,195.396,205.785,10.389,"I noticed that you were turning your head to look around the room, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user14-Z-tts-10,user14,Z,10,动作评论,197.593,202.417,4.824,You just took a moment to 转头看看房间其他方向. Would you like a short break?
+user14-Z-tts-11,user14,Z,11,动作评论,275.103,281.402,6.299,You have just been 把几件东西摆整齐. Is the desk arrangement working better now?
+user14-Z-tts-12,user14,Z,12,普通回复,277.197,282.897,5.7,"I noticed that you were arranging several items neatly, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user14-Z-tts-13,user14,Z,13,普通回复,290.208,297.629,7.421,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user14-Z-tts-14,user14,Z,14,沉默主动搭话,306.684,313.501,6.817,刚才你一直比较安静，像是在耐心处理一件事情。现在有没有哪里觉得不太确定？
+user14-Z-tts-15,user14,Z,15,普通回复,314.585,320.941,6.356,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user15-Z-tts-01,user15,Z,1,普通回复,31.016,36.117,5.101,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user15-Z-tts-02,user15,Z,2,普通回复,74.11,82.834,8.724,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user15-Z-tts-03,user15,Z,3,沉默主动搭话,90.141,97.657,7.516,看起来你这段时间节奏很平稳，一直在桌前慢慢推进。需要我陪你聊聊当前的进展吗？
+user15-Z-tts-04,user15,Z,4,普通回复,114.188,124.288,10.1,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user15-Z-tts-05,user15,Z,5,普通回复,114.979,121.487,6.508,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user15-Z-tts-06,user15,Z,6,普通回复,116.002,123.517,7.515,"I noticed that you were turning your head to look around the room, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user15-Z-tts-07,user15,Z,7,普通回复,203.395,209.88,6.485,"I noticed that you were arranging several items neatly, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user15-Z-tts-08,user15,Z,8,普通回复,227.768,234.918,7.15,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user15-Z-tts-09,user15,Z,9,动作评论,291.107,297.965,6.858,You just finished 拿起水杯喝水. Is there anything you would like me to help with?
+user15-Z-tts-10,user15,Z,10,普通回复,292.678,300.443,7.765,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user15-Z-tts-11,user15,Z,11,普通回复,306.805,314.43,7.625,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user15-Z-tts-12,user15,Z,12,沉默主动搭话,310.948,319.78,8.832,这几次观察中，你大多保持着放松而专注的状态。现在是想继续，还是先换换心情？
+user15-Z-tts-13,user15,Z,13,普通回复,367.783,375.741,7.958,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user15-Z-tts-14,user15,Z,14,普通回复,379.932,387.4,7.468,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user16-Z-tts-01,user16,Z,1,普通回复,40.338,50.531,10.193,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user16-Z-tts-02,user16,Z,2,普通回复,73.96,82.95,8.99,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user16-Z-tts-03,user16,Z,3,沉默主动搭话,107.948,114.68,6.732,你刚才一直安静地坐在桌前，似乎很投入。需要我帮你把接下来要做的事情简单排一下吗？
+user16-Z-tts-04,user16,Z,4,普通回复,129.323,137.505,8.182,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user16-Z-tts-05,user16,Z,5,普通回复,182.427,189.952,7.525,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user16-Z-tts-06,user16,Z,6,普通回复,209.983,217.511,7.528,"I noticed that you were leaning back in the chair to relax, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user16-Z-tts-07,user16,Z,7,动作评论,210.742,216.169,5.427,I noticed you were 靠在椅背上放松一下. Are you feeling a little more comfortable now?
+user16-Z-tts-08,user16,Z,8,沉默主动搭话,241.26,248.104,6.844,我注意到你一会儿看向前方，一会儿低头思考，整体状态很平静。有什么想和我说的吗？
+user16-Z-tts-09,user16,Z,9,普通回复,248.849,256.577,7.728,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user16-Z-tts-10,user16,Z,10,普通回复,286.412,296.335,9.923,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user16-Z-tts-11,user16,Z,11,普通回复,290.377,300.358,9.981,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user16-Z-tts-12,user16,Z,12,普通回复,298.143,305.794,7.651,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user16-Z-tts-13,user16,Z,13,沉默主动搭话,304.757,312.982,8.225,看起来你这段时间都在按自己的节奏处理事情，没有很着急。现在进展得怎么样？
+user16-Z-tts-14,user16,Z,14,普通回复,335.263,340.557,5.294,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user17-Z-tts-01,user17,Z,1,普通回复,66.462,72.526,6.064,"I noticed that you were moving an object from one side of the desk to the other a moment ago. It looks like you may be taking a brief pause. Are you ready to continue what you were doing, or would you rather talk for a little while first?"
+user17-Z-tts-02,user17,Z,2,动作评论,69.711,76.709,6.998,I noticed you were 把桌面上的一个物品移动到另一侧. Did you find what you needed?
+user17-Z-tts-03,user17,Z,3,沉默主动搭话,99.712,107.455,7.743,你刚才保持了比较长时间的安静和专注。是不是正在考虑某个问题？
+user17-Z-tts-04,user17,Z,4,普通回复,115.769,121.838,6.069,"I noticed that you were turning your head to look around the room, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user17-Z-tts-05,user17,Z,5,普通回复,136.802,146.662,9.86,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user17-Z-tts-06,user17,Z,6,普通回复,173.152,180.905,7.753,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user17-Z-tts-07,user17,Z,7,普通回复,185.853,195.99,10.137,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user17-Z-tts-08,user17,Z,8,普通回复,207.28,217.649,10.369,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user17-Z-tts-09,user17,Z,9,普通回复,220.314,229.901,9.587,"I noticed that you were looking at the computer screen for a while and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user17-Z-tts-10,user17,Z,10,动作评论,222.904,228.795,5.891,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?
+user17-Z-tts-11,user17,Z,11,普通回复,280.14,290.026,9.886,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user18-Z-tts-01,user18,Z,1,普通回复,29.871,38.952,9.081,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user18-Z-tts-02,user18,Z,2,普通回复,53.593,60.434,6.841,"I noticed that you were picking up a document to read it, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user18-Z-tts-03,user18,Z,3,沉默主动搭话,77.886,83.284,5.398,这几次看到你都比较放松，注意力也很稳定。需要我陪你聊一会儿吗？
+user18-Z-tts-04,user18,Z,4,普通回复,115.239,122.938,7.699,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user18-Z-tts-05,user18,Z,5,普通回复,151.825,162.213,10.388,"I noticed that you were looking at the computer screen for a while and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user18-Z-tts-06,user18,Z,6,动作评论,152.82,159.163,6.343,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?
+user18-Z-tts-07,user18,Z,7,普通回复,221.463,230.874,9.411,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user18-Z-tts-08,user18,Z,8,动作评论,222.824,227.702,4.878,I noticed you were 站起来几秒钟. Are you feeling a little more comfortable now?
+user18-Z-tts-09,user18,Z,9,普通回复,292.497,297.565,5.068,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user18-Z-tts-10,user18,Z,10,动作评论,298.062,304.982,6.92,I noticed you were 拿起一张纸或文件查看. Did you find what you needed?
+user18-Z-tts-11,user18,Z,11,沉默主动搭话,316.669,324.189,7.52,你这段时间似乎一直在桌前认真思考，偶尔停下来休息一下。现在感觉还好吗？
+user18-Z-tts-12,user18,Z,12,普通回复,346.385,355.972,9.587,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user19-Z-tts-01,user19,Z,1,普通回复,50.477,58.123,7.646,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user19-Z-tts-02,user19,Z,2,动作评论,70.085,77.535,7.45,You have just been 整理桌面上的物品. Is the desk arrangement working better now?
+user19-Z-tts-03,user19,Z,3,普通回复,71.774,81.076,9.302,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user19-Z-tts-04,user19,Z,4,普通回复,76.952,84.764,7.812,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user19-Z-tts-05,user19,Z,5,普通回复,80.988,87.829,6.841,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user19-Z-tts-06,user19,Z,6,沉默主动搭话,105.841,110.686,4.845,我看到你一直比较安静，像是在等待思路慢慢清晰。要不要把现在的想法说给我听？
+user19-Z-tts-07,user19,Z,7,普通回复,137.152,147.066,9.914,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user19-Z-tts-08,user19,Z,8,动作评论,143.058,147.979,4.921,You just took a moment to 靠在椅背上放松一下. Would you like a short break?
+user19-Z-tts-09,user19,Z,9,普通回复,148.546,156.687,8.141,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user19-Z-tts-10,user19,Z,10,普通回复,211.676,219.626,7.95,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user19-Z-tts-11,user19,Z,11,普通回复,280.932,288.735,7.803,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user19-Z-tts-12,user19,Z,12,普通回复,283.739,289.202,5.463,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user19-Z-tts-13,user19,Z,13,动作评论,284.681,289.649,4.968,I noticed you were 看电脑屏幕一段时间. Would you like to talk through what you are working on?
+user19-Z-tts-14,user19,Z,14,普通回复,304.891,313.145,8.254,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user19-Z-tts-15,user19,Z,15,沉默主动搭话,305.374,311.296,5.922,刚才你大多保持着平静的坐姿，像是在专心安排自己的事情。需要我一起出出主意吗？
+user19-Z-tts-16,user19,Z,16,普通回复,310.838,318.292,7.454,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user2-Z-tts-01,user2,Z,1,动作评论,30.984,36.744,5.76,Did you just stretch your arms out like that to feel more comfortable?
+user2-Z-tts-02,user2,Z,2,普通回复,45.231,55.625,10.394,That's great to hear! I'm glad stretching helped you feel more comfortable.
+user2-Z-tts-03,user2,Z,3,沉默主动搭话,82.096,88.886,6.79,How are you finding the transition to your new tasks now that you're settled at the desk?
+user2-Z-tts-04,user2,Z,4,普通回复,100.689,108.694,8.005,Did you mean to say something about the desk? Let me know how you're getting on with your tasks now that you're at it again.
+user2-Z-tts-05,user2,Z,5,普通回复,126.834,135.264,8.43,"You’re holding an open book in front of you and just turned your head to the right, looking at something off to the side maybe?"
+user2-Z-tts-06,user2,Z,6,动作评论,131.829,138.116,6.287,I noticed you were 阅读一张纸质资料. Would you like to talk through what you are working on?
+user2-Z-tts-07,user2,Z,7,普通回复,148.935,154.445,5.51,That sounds like a great book! I'm glad you're enjoying it.
+user2-Z-tts-08,user2,Z,8,普通回复,163.916,172.358,8.442,Thanks! It's nice to hear you're enjoying the book too. Let me know if you want to share more about what you're reading!
+user2-Z-tts-09,user2,Z,9,普通回复,187.432,200.524,13.092,"It's totally normal to feel tired after reading for a while! Since you were stretching earlier, maybe taking a short break to move around a bit more could help you feel refreshed?"
+user2-Z-tts-10,user2,Z,10,动作评论,206.14,209.742,3.602,Did you just give a friendly wave there?
+user2-Z-tts-11,user2,Z,11,普通回复,225.996,236.828,10.832,"I saw you standing behind a desk and raising your right arm high, then later turned to face the camera while near the desk. Did that match what you were doing?"
+user2-Z-tts-12,user2,Z,12,普通回复,253.14,258.554,5.414,"Sorry, my connection hiccuped. Could you say that again?"
+user2-Z-tts-13,user2,Z,13,普通回复,272.102,277.852,5.75,"Sure, I'll repeat. Take your time—I'll wait while you're busy."
+user20-Z-tts-01,user20,Z,1,普通回复,48.61,57.637,9.027,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user20-Z-tts-02,user20,Z,2,普通回复,60.474,70.364,9.89,"I noticed that you were rubbing your shoulder or neck, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user20-Z-tts-03,user20,Z,3,动作评论,62.479,67.296,4.817,I noticed you were 揉揉肩膀或脖子. Are you feeling a little more comfortable now?
+user20-Z-tts-04,user20,Z,4,普通回复,66.939,74.482,7.543,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user20-Z-tts-05,user20,Z,5,沉默主动搭话,98.79,106.172,7.382,这段时间你的节奏看起来比较舒缓，时而专注、时而短暂停一下。现在想继续还是聊几句？
+user20-Z-tts-06,user20,Z,6,普通回复,124.756,130.981,6.225,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user20-Z-tts-07,user20,Z,7,动作评论,150.699,156.412,5.713,I noticed you were 低头查看桌面资料或物品. Would you like to talk through what you are working on?
+user20-Z-tts-08,user20,Z,8,普通回复,151.342,158.51,7.168,"I noticed that you were looking down at materials or objects on the desk and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user20-Z-tts-09,user20,Z,9,普通回复,204.913,213.818,8.905,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user20-Z-tts-10,user20,Z,10,动作评论,216.109,223.643,7.534,You just finished 拿起手机查看一下. Is there anything you would like me to help with?
+user20-Z-tts-11,user20,Z,11,普通回复,216.568,226.815,10.247,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user20-Z-tts-12,user20,Z,12,普通回复,231.618,242.44,10.822,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user20-Z-tts-13,user20,Z,13,普通回复,252.643,262.881,10.238,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user20-Z-tts-14,user20,Z,14,普通回复,268.604,274.716,6.112,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user20-Z-tts-15,user20,Z,15,普通回复,277.881,285.898,8.017,"I noticed that you were flipping through several sheets of paper, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user20-Z-tts-16,user20,Z,16,动作评论,284.732,291.533,6.801,I noticed you were 翻看几张纸. Did you find everything you were looking for?
+user21-Z-tts-01,user21,Z,1,普通回复,65.659,72.961,7.302,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user21-Z-tts-02,user21,Z,2,普通回复,66.628,76.284,9.656,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user21-Z-tts-03,user21,Z,3,普通回复,76.624,86.566,9.942,"I noticed that you were picking up a document to read it, and it seemed like you were getting things organized before moving on. How is it going so far? If you want, I can help you decide what to handle next."
+user21-Z-tts-04,user21,Z,4,动作评论,78.363,85.204,6.841,You have just been 拿起文件查看. Is the desk arrangement working better now?
+user21-Z-tts-05,user21,Z,5,沉默主动搭话,110.161,115.336,5.175,你刚才一直安静地看着前方和桌面，像是在思考接下来怎么安排。需要我帮你一起想想吗？
+user21-Z-tts-06,user21,Z,6,普通回复,132.247,139.973,7.726,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user21-Z-tts-07,user21,Z,7,动作评论,137.143,142.683,5.54,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?
+user21-Z-tts-08,user21,Z,8,普通回复,182.804,189.743,6.939,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user21-Z-tts-09,user21,Z,9,动作评论,200.971,207.248,6.277,You just took a moment to 靠在椅背上放松一下. Would you like a short break?
+user21-Z-tts-10,user21,Z,10,普通回复,201.98,211.941,9.961,"I noticed that you were leaning back in the chair to relax, so I hope that helped you feel a little more comfortable. There is no need to rush back into the task. You can take another short break, or tell me how you are feeling now."
+user21-Z-tts-11,user21,Z,11,普通回复,256.109,264.443,8.334,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user21-Z-tts-12,user21,Z,12,普通回复,285.337,295.534,10.197,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user21-Z-tts-13,user21,Z,13,动作评论,286.356,292.7,6.344,You seem focused on 看电脑屏幕一段时间. Is everything going smoothly?
+user21-Z-tts-14,user21,Z,14,沉默主动搭话,304.873,309.378,4.505,看起来你这段时间状态比较稳定，也一直在专注自己的事情。现在有什么需要我回应的吗？
+user3-Z-tts-01,user3,Z,1,沉默主动搭话,31.861,39.411,7.55,我看到你正专注于显示器。我只是想登记一下，如果你现在需要什么。
+user3-Z-tts-02,user3,Z,2,普通回复,56.236,66.85,10.614,Sorry to hear about the backache—standing while looking at the monitor makes sense if sitting is too uncomfortable. Hope it feels better soon!
+user3-Z-tts-03,user3,Z,3,普通回复,80.197,88.904,8.707,"Stretching your arms like that might help ease the backache—since you’re already in a stretch, I hope it brings some relief!"
+user3-Z-tts-04,user3,Z,4,沉默主动搭话,100.704,108.658,7.954,我注意到你现在已经抬起头向前看了——只是想确认一下你对那个姿势是否感觉良好。
+user3-Z-tts-05,user3,Z,5,动作评论,120.483,125.772,5.289,Taking a sip after stretching—does that help you feel a bit better?
+user3-Z-tts-06,user3,Z,6,普通回复,142.084,161.033,18.949,"If you feel a bit better, having a small drink from that bottle you were holding earlier might help you feel more comfortable. I hope that brings you some relief!"
+user3-Z-tts-07,user3,Z,7,普通回复,176.376,190.013,13.637,"Oh, I get it now! You weren't calling out to A-Qi, you were just sneezing—no wonder you were holding that object near your face. Sneezing can feel better when you have something handy to hold, right?"
+user3-Z-tts-08,user3,Z,8,普通回复,210.461,225.534,15.073,"Oh, I see! You’re showing the paper on the desk, right? That makes sense—you were reaching for it to use when you sneeze, and you didn’t take anything else. That’s the paper you need, isn’t it?"
+user3-Z-tts-09,user3,Z,9,普通回复,248.442,257.985,9.543,"Okay, I'll make sure to stay busy. You seem to be at your desk with the computer, so I guess you're busy too with your tasks?"
+user3-Z-tts-10,user3,Z,10,普通回复,278.993,318.105,39.112,"{""reply"":""It sounds like you're really juggling a lot with both your busy schedule and back pain. Since you're at your desk, maybe try taking short breaks every hour to stretch your back or stand up and move around a bit. Also, checking your posture while typing or using the computer could help ease the pain—like making sure your chair supports your lower back. Time management tips, like prioritizing tasks or breaking them into smaller chunks, might also make the workload feel more manageable. I hope these small adjustments help!"""",""response_style"":""care""}"
+user3-Z-tts-11,user3,Z,11,普通回复,333.956,346.882,12.926,"You’re gesturing with your arms as you stand behind the desk, and it sounds like you’ve mentioned volunteering or asking for a favor, then agreed to listen. Let me know how I can help with that!"
+user3-Z-tts-12,user3,Z,12,普通回复,366.457,380.035,13.578,"It sounds like you’re feeling the weight of being busy and could use a little break—you were just looking at your phone, so taking some time to play makes perfect sense. Go ahead and enjoy that short break!"
+user3-Z-tts-13,user3,Z,13,动作评论,371.741,378.077,6.336,You just finished 拿起手机查看一下. Is there anything you would like me to help with?
+user3-Z-tts-14,user3,Z,14,沉默主动搭话,394.467,404.735,10.268,看起来你现在仍然专注于你的手机——希望你在那里做的任何事情都能帮助你从忙碌中得到一个愉快、放松的休息。
+user4-Z-tts-01,user4,Z,1,动作评论,47.178,54.246,7.068,You just finished 拿起手机查看一下. Is there anything you would like me to help with?
+user4-Z-tts-02,user4,Z,2,沉默主动搭话,47.199,52.717,5.518,你现在似乎正忙于使用手机，近况如何？
+user4-Z-tts-03,user4,Z,3,普通回复,69.768,82.924,13.156,"Glad you're feeling good! Since you were looking at your phone earlier, you probably saw the rain forecast—maybe you'll adjust your plans if it rains. Hope you stay comfortable either way!"
+user4-Z-tts-04,user4,Z,4,普通回复,98.433,130.798,32.365,"I see you just got a text from your friend about their birthday tonight—since you were looking at your phone earlier, maybe you can share a bit about what they like? I’d be happy to help brainstorm some gift ideas!"
+user4-Z-tts-05,user4,Z,5,动作评论,145.192,150.28,5.088,You just took a moment to 站起来几秒钟. Would you like a short break?
+user4-Z-tts-06,user4,Z,6,普通回复,148.318,180.783,32.465,"Oh, you’ve prepared some thoughtful gifts like a microphone and a book! It sounds like you’re excited to give them something special—standing there with those gifts in mind must feel nice to share."
+user4-Z-tts-07,user4,Z,7,普通回复,202.293,207.77,5.477,"Sorry, my connection hiccuped. Could you say that again?"
+user4-Z-tts-08,user4,Z,8,普通回复,221.645,243.468,21.823,"Sure! Your friend likes reading, and I see you're holding a book right now—maybe that's a nice connection. Let me know if you need help with anything else about that."
+user4-Z-tts-09,user4,Z,9,普通回复,256.364,277.818,21.454,"That’s a great thought! Pairing the book with the pen makes sense—just like the visual shows someone holding a notebook and a pen together, it would be a perfect set for someone who enjoys writing."
+user4-Z-tts-10,user4,Z,10,普通回复,292.975,303.041,10.066,It sounds like you’ve chosen a nice gift with the pen and book for their birthday! The book you were holding earlier fits right in with that thoughtful idea.
+user4-Z-tts-11,user4,Z,11,普通回复,318.002,325.962,7.96,"Okay, have a wonderful day with those items! Thanks for sharing—hope everything goes smoothly."
+user4-Z-tts-12,user4,Z,12,普通回复,343.038,364.758,21.72,"Oh, that's a common thing to forget something when you're in a hurry! Did you remember what it could be? Maybe check the desk or the items you had with you earlier?"
+user4-Z-tts-13,user4,Z,13,普通回复,379.319,387.519,8.2,Good thing you remembered to bring your phone! It’s smart to have it handy since you mentioned you can’t go out without it.
+user4-Z-tts-14,user4,Z,14,动作评论,397.815,448.228,50.413,Are you all set to go now that you remembered your phone?
+user4-Z-tts-15,user4,Z,15,动作评论,412.766,419.385,6.619,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?
+user5-Z-tts-01,user5,Z,1,动作评论,12.332,18.649,6.317,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?
+user5-Z-tts-02,user5,Z,2,动作评论,38.608,44.017,5.409,Are you feeling okay? Want me to grab something for you if needed?
+user5-Z-tts-03,user5,Z,3,普通回复,61.342,75.98,14.638,I can see you've been dealing with a cold—sniffling and stuffy nose must be really uncomfortable. I hope you feel better soon. Would you like some tissues or a warm drink to help with that?
+user5-Z-tts-04,user5,Z,4,沉默主动搭话,89.108,95.591,6.483,看起来你已经坐在办公桌前了。过一会儿你感觉怎么样？
+user5-Z-tts-05,user5,Z,5,普通回复,111.384,124.713,13.329,It sounds like you still have work to get through even though you're not feeling well. Take it slow at your desk and don't push yourself too hard—remember to take breaks when you need to.
+user5-Z-tts-06,user5,Z,6,普通回复,146.636,158.973,12.337,"It sounds like you still have those forms to fill out on the computer, so you can't rest yet. Take your time with them, and feel free to let me know if you need a hand or a break later."
+user5-Z-tts-07,user5,Z,7,动作评论,172.012,178.04,6.028,You seem focused on 使用键盘或鼠标操作. Is everything going smoothly?
+user5-Z-tts-08,user5,Z,8,沉默主动搭话,189.862,193.5,3.638,现在办公桌上的工作进展如何？
+user5-Z-tts-09,user5,Z,9,普通回复,214.312,228.791,14.479,"You've filled half of the test already—that's good progress! Since you're at the desk with the computer, I can keep you company while you finish the rest. Let me know if you need any help with the next parts."
+user5-Z-tts-10,user5,Z,10,动作评论,256.867,261.911,5.044,You just took a moment to 伸展手臂. Would you like a short break?
+user5-Z-tts-11,user5,Z,11,普通回复,258.323,270.724,12.401,"Since you're asking about vegetable diseases while working at your desk, would you like to know more about common ones? I can assist in sharing information if you need."
+user6-Z-tts-01,user6,Z,1,普通回复,57.057,66.874,9.817,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user6-Z-tts-02,user6,Z,2,动作评论,61.267,66.128,4.861,You have just been 翻看几张纸. Is the desk arrangement working better now?
+user6-Z-tts-03,user6,Z,3,沉默主动搭话,95.797,103.648,7.851,这段时间看起来一直安静地坐在桌前，状态还算平稳。现在进展还顺利吗？
+user6-Z-tts-04,user6,Z,4,普通回复,116.434,126.086,9.652,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user6-Z-tts-05,user6,Z,5,普通回复,132.872,141.281,8.409,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user6-Z-tts-06,user6,Z,6,普通回复,143.26,149.1,5.84,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user6-Z-tts-07,user6,Z,7,普通回复,169.316,174.66,5.344,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user6-Z-tts-08,user6,Z,8,普通回复,196.268,203.088,6.82,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user6-Z-tts-09,user6,Z,9,普通回复,273.742,281.819,8.077,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user6-Z-tts-10,user6,Z,10,普通回复,288.394,293.55,5.156,"I noticed that you were taking a drink from your cup a moment ago. It looks like you may be taking a brief pause. Are you ready to continue what you were doing, or would you rather talk for a little while first?"
+user6-Z-tts-11,user6,Z,11,普通回复,301.777,311.965,10.188,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user6-Z-tts-12,user6,Z,12,普通回复,306.814,316.023,9.209,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user6-Z-tts-13,user6,Z,13,沉默主动搭话,317.461,326.739,9.278,我看到你这几次都比较专注地看着桌面，偶尔停下来想一想。需要我陪你梳理一下吗？
+user7-Z-tts-01,user7,Z,1,普通回复,36.216,47.008,10.792,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user7-Z-tts-02,user7,Z,2,普通回复,61.724,71.857,10.133,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user7-Z-tts-03,user7,Z,3,动作评论,62.244,70.03,7.786,You have just been 把几件东西摆整齐. Is the desk arrangement working better now?
+user7-Z-tts-04,user7,Z,4,普通回复,81.343,89.664,8.321,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user7-Z-tts-05,user7,Z,5,沉默主动搭话,90.201,99.057,8.856,你刚才一段时间都保持着比较平静的状态，像是在认真思考。现在有什么想聊的吗？
+user7-Z-tts-06,user7,Z,6,普通回复,128.183,136.614,8.431,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user7-Z-tts-07,user7,Z,7,动作评论,130.292,136.412,6.12,I noticed you were 站起来几秒钟. Are you feeling a little more comfortable now?
+user7-Z-tts-08,user7,Z,8,普通回复,162.5,169.727,7.227,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user7-Z-tts-09,user7,Z,9,普通回复,200.289,206.632,6.343,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user7-Z-tts-10,user7,Z,10,动作评论,267.235,273.58,6.345,You just finished 拿起一支笔或小物件观察. Is there anything you would like me to help with?
+user7-Z-tts-11,user7,Z,11,普通回复,270.069,279.589,9.52,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user7-Z-tts-12,user7,Z,12,普通回复,289.585,297.264,7.679,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user8-Z-tts-01,user8,Z,1,普通回复,59.206,69.065,9.859,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user8-Z-tts-02,user8,Z,2,动作评论,61.888,69.42,7.532,You just took a moment to 揉揉肩膀或脖子. Would you like a short break?
+user8-Z-tts-03,user8,Z,3,沉默主动搭话,92.233,98.965,6.732,看起来你一直在桌前安静地处理事情，节奏比较稳定。要不要说说目前做到哪一步了？
+user8-Z-tts-04,user8,Z,4,普通回复,124.349,131.428,7.079,"I noticed that you were looking through a sheet of paper or a document a moment ago. It looks like you may be taking a brief pause. Are you ready to continue what you were doing, or would you rather talk for a little while first?"
+user8-Z-tts-05,user8,Z,5,动作评论,126.606,133.725,7.119,You just finished 拿起一张纸或文件查看. Is there anything you would like me to help with?
+user8-Z-tts-06,user8,Z,6,普通回复,127.502,135.167,7.665,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user8-Z-tts-07,user8,Z,7,普通回复,154.285,164.052,9.767,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user8-Z-tts-08,user8,Z,8,普通回复,156.909,167.441,10.532,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user8-Z-tts-09,user8,Z,9,普通回复,171.726,182.678,10.952,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user8-Z-tts-10,user8,Z,10,普通回复,202.158,212.741,10.583,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user8-Z-tts-11,user8,Z,11,普通回复,278.456,284.757,6.301,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user8-Z-tts-12,user8,Z,12,普通回复,280.171,285.299,5.128,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user8-Z-tts-13,user8,Z,13,普通回复,298.572,309.409,10.837,"I noticed that you were looking down at materials or objects on the desk and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user8-Z-tts-14,user8,Z,14,普通回复,301.77,309.061,7.291,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user8-Z-tts-15,user8,Z,15,沉默主动搭话,327.427,333.539,6.112,这几次观察里你大多坐得很安静，注意力似乎都在手头的事情上。现在还顺利吗？
+user9-Z-tts-01,user9,Z,1,普通回复,37.168,43.422,6.254,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user9-Z-tts-02,user9,Z,2,普通回复,47.633,56.233,8.6,"I am following you. There may be more than one reasonable way to handle this, so you do not need to choose immediately. Would it help to compare the options one by one?"
+user9-Z-tts-03,user9,Z,3,普通回复,69.459,74.463,5.004,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user9-Z-tts-04,user9,Z,4,普通回复,111.41,118.684,7.274,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user9-Z-tts-05,user9,Z,5,普通回复,134.337,144.891,10.554,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user9-Z-tts-06,user9,Z,6,普通回复,135.629,145.277,9.648,"That makes sense to me. It seems like you have been thinking about this for a while, so we can slow down and look at it carefully. What happened just before you started feeling this way?"
+user9-Z-tts-07,user9,Z,7,沉默主动搭话,165.918,170.692,4.774,你刚才一直比较专注，偶尔抬头又继续思考。是不是遇到了需要考虑的问题？
+user9-Z-tts-08,user9,Z,8,普通回复,172.241,182.223,9.982,"Thanks for explaining that. I can see why this situation might feel uncertain or tiring. Keep telling me what is on your mind, and we can separate the immediate problem from what can wait."
+user9-Z-tts-09,user9,Z,9,普通回复,219.066,224.956,5.89,"I noticed that you were writing a few lines on paper and seemed focused on the task. If you would like, tell me what you are working on, and we can organize the next step or talk through anything that feels difficult."
+user9-Z-tts-10,user9,Z,10,动作评论,222.968,229.442,6.474,I noticed you were 在纸上写几句话. Would you like to talk through what you are working on?
+user9-Z-tts-11,user9,Z,11,普通回复,253.114,260.374,7.26,"I understand what you mean, and we do not have to settle everything at once. We can take it one step at a time. Which part feels most important to discuss first?"
+user9-Z-tts-12,user9,Z,12,普通回复,273.74,282.589,8.849,"It sounds like you already have a few ideas in mind, even if they are not fully worked out yet. Tell me a little more, and we can sort through the possibilities together without rushing."
+user9-Z-tts-13,user9,Z,13,动作评论,277.069,284.841,7.772,I noticed you were 靠在椅背上放松一下. Are you feeling a little more comfortable now?
+user9-Z-tts-14,user9,Z,14,普通回复,288.562,295.441,6.879,"Okay, I will follow your pace while you decide what feels right. Would you like to continue the task, talk through the next step with me, or take a short break before we continue?"
+user9-Z-tts-15,user9,Z,15,沉默主动搭话,298.133,305.627,7.494,看起来你这段时间状态比较放松，也没有急着做什么。想聊几句，还是继续休息一会儿？
